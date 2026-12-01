@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: elasticsearch
-          image: ghcr.io/isec-tut/containers/elasticsearch@sha256:1564e96a2c184ac07053d07771ffe68773ac915f7172c496a9f9298ac4410625
+          image: ghcr.io/isec-tut/containers/elasticsearch@sha256:b79a3fc8ffde5e577f61f500bc7c710bba431b66b074f3dadde853e3ec246eee
           command: ["/bin/sh"]
           args: ["-c", "exit 0"]
         - name: mongo
