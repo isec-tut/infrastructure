@@ -48,7 +48,7 @@ spec:
           serviceAccount: nextcloud
           containers:
             - name: kubectl
-              image: ghcr.io/isec-tut/containers/kubectl@sha256:b6f88bd47119816cac4199f7ee74dce4e9b2f7bc6162ae4b8f4f75f1ed6d36d3
+              image: ghcr.io/isec-tut/containers/kubectl@sha256:2e9039cb3d80f79196e41a00ab266be71d457da5b15c69972591039f400431ba
               imagePullPolicy: IfNotPresent
               args:
                 [
